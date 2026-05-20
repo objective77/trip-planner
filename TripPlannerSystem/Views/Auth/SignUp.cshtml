@@ -1,0 +1,175 @@
+﻿@model TripPlannerSystem.Models.SignUpViewModel
+@{
+    ViewData["Title"] = "Sign Up";
+}
+
+<div class="auth-page">
+    <div class="auth-card auth-card-wide">
+        <div class="auth-header">
+            <a href="/" class="auth-brand">✈ SafarNama</a>
+            <h2>Create Your Account</h2>
+            <p>Join Pakistan's premier travel platform</p>
+        </div>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert alert-error">✕ @ViewBag.Error</div>
+        }
+
+        <form method="post" action="/Auth/SignUp">
+
+            <div class="form-group">
+                <label>I am registering as</label>
+                <select name="Role" id="roleSelect" class="form-control" onchange="toggleRoleFields()">
+                    <option value="Traveler">Traveler</option>
+                    <option value="Company">Travel Company</option>
+                </select>
+            </div>
+
+            <!-- ── TRAVELER FIELDS ── -->
+            <div id="travelerFields">
+                <div class="form-section-title">Personal Information</div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Username</label>
+                        <input type="text" name="Username" class="form-control"
+                               placeholder="e.g. ali_explorer" />
+                    </div>
+                    <div class="form-group">
+                        <label>City of Residence</label>
+                        <input type="text" name="CityOfResidence" class="form-control"
+                               placeholder="e.g. Lahore, Karachi" />
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <div class="phone-input-group">
+                            <span class="phone-prefix">+92</span>
+                            <input type="text" name="PhoneNumber" id="travelerPhone"
+                                   class="form-control phone-input"
+                                   placeholder="3001234567" maxlength="10"
+                                   oninput="this.value=this.value.replace(/[^0-9]/g,'')"
+                                   onblur="formatPhone('travelerPhone', 'PhoneNumber')" />
+                        </div>
+                        <small>Enter 10 digits after +92</small>
+                    </div>
+                    <div class="form-group">
+                        <label>Date of Birth</label>
+                        <input type="date" name="DateOfBirth" class="form-control"
+                               max="@DateTime.Today.AddYears(-18).ToString("yyyy-MM-dd")" />
+                        <small>Must be 18 years or older</small>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Dietary Requirements</label>
+                    <input type="text" name="DietaryPreferences" class="form-control"
+                           placeholder="e.g. Vegetarian, No nuts, Halal only..." />
+                    <small>Optional — helps companies prepare for your needs</small>
+                </div>
+            </div>
+
+            <!-- ── COMPANY FIELDS ── -->
+            <div id="companyFields" style="display:none">
+                <div class="form-section-title">Business Information</div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Business / Agency Name</label>
+                        <input type="text" name="CompanyName" class="form-control"
+                               placeholder="e.g. Roam Pakistan Tours" />
+                    </div>
+                    <div class="form-group">
+                        <label>Business Registration / License No.</label>
+                        <input type="text" name="RegistrationNumber" class="form-control"
+                               placeholder="e.g. REG-12345" />
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Business Phone Number</label>
+                        <div class="phone-input-group">
+                            <span class="phone-prefix">+92</span>
+                            <input type="text" name="CompanyPhone" id="companyPhone"
+                                   class="form-control phone-input"
+                                   placeholder="3001234567" maxlength="10"
+                                   oninput="this.value=this.value.replace(/[^0-9]/g,'')"
+                                   onblur="formatPhone('companyPhone', 'CompanyPhone')" />
+                        </div>
+                        <small>Enter 10 digits after +92</small>
+                    </div>
+                    <div class="form-group">
+                        <label>Official Address / Headquarters</label>
+                        <input type="text" name="Address" class="form-control"
+                               placeholder="e.g. 123 Mall Road, Lahore" />
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── SHARED FIELDS ── -->
+            <div class="form-section-title">Account Credentials</div>
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="Email" class="form-control"
+                       placeholder="your@email.com" required />
+                <small>Must be unique across all account types</small>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" name="Password" class="form-control"
+                           placeholder="Min 8 characters" required />
+                    <small>At least 8 characters and one digit</small>
+                </div>
+                <div class="form-group">
+                    <label>Confirm Password</label>
+                    <input type="password" name="ConfirmPassword" class="form-control"
+                           placeholder="Repeat password" required />
+                </div>
+            </div>
+
+            <button type="submit" class="btn-form-primary">Create Account</button>
+        </form>
+
+        <div class="auth-footer">
+            Already have an account? <a href="/Auth/Login">Sign In</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    function toggleRoleFields() {
+        var r = document.getElementById('roleSelect').value;
+        document.getElementById('travelerFields').style.display = r === 'Traveler' ? 'block' : 'none';
+        document.getElementById('companyFields').style.display  = r === 'Company'  ? 'block' : 'none';
+    }
+
+    function formatPhone(inputId, fieldName) {
+        var input = document.getElementById(inputId);
+        var digits = input.value.replace(/[^0-9]/g, '');
+        input.value = digits;
+        // Set the actual form field value with +92 prefix
+        input.setAttribute('data-full', '+92' + digits);
+    }
+
+    // Override form submit to set full phone values
+    document.querySelector('form').addEventListener('submit', function() {
+        var tp = document.getElementById('travelerPhone');
+        if (tp && tp.value) tp.name = '';
+
+        var cp = document.getElementById('companyPhone');
+        if (cp && cp.value) cp.name = '';
+
+        // Set hidden full values
+        var tFull = document.createElement('input');
+        tFull.type = 'hidden';
+        tFull.name = 'PhoneNumber';
+        tFull.value = tp && tp.value ? '+92' + tp.value : '';
+        document.querySelector('form').appendChild(tFull);
+
+        var cFull = document.createElement('input');
+        cFull.type = 'hidden';
+        cFull.name = 'CompanyPhone';
+        cFull.value = cp && cp.value ? '+92' + cp.value : '';
+        document.querySelector('form').appendChild(cFull);
+    });
+</script>

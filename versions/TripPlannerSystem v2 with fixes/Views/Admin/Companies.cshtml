@@ -1,0 +1,53 @@
+﻿@model List<TripPlannerSystem.Models.Company>
+@{
+    ViewData["Title"] = "Manage Companies";
+}
+
+<div class="dashboard-page">
+    <div class="dashboard-header">
+        <h1>Travel Companies</h1>
+        <p>All registered travel companies on the platform.</p>
+    </div>
+
+    <div class="table-card">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Company Name</th>
+                    <th>Email</th>
+                    <th>Description</th>
+                    <th>Joined</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var c in Model)
+                {
+                    <tr>
+                        <td>@c.CompanyID</td>
+                        <td><strong>@c.CompanyName</strong></td>
+                        <td>@c.Email</td>
+                        <td>
+                            <span class="desc-preview">
+                                @(c.Description?.Length > 60
+                                    ? c.Description.Substring(0, 60) + "..."
+                                    : c.Description ?? "—")
+                            </span>
+                        </td>
+                        <td>@c.CreatedAt.ToString("dd MMM yyyy")</td>
+                        <td>
+                            <form method="post" action="/Admin/DeleteCompany" style="display:inline">
+                                <input type="hidden" name="companyID" value="@c.CompanyID" />
+                                <button type="submit" class="btn-danger-sm"
+                                        onclick="return confirm('Delete this company?')">
+                                    Delete
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

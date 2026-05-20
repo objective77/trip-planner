@@ -1,0 +1,623 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\company\\editdeal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\company\\editdeal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\company\\createdeal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\company\\createdeal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\traveler\\pastbookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\traveler\\pastbookings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\traveler\\booksuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\traveler\\booksuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\traveler\\bookconfirm.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\traveler\\bookconfirm.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\traveler\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\traveler\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\controllers\\travelercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:controllers\\travelercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\models\\bookingmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:models\\bookingmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\models\\dealmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:models\\dealmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\traveler\\browsedeals.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\traveler\\browsedeals.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\traveler\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\traveler\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\models\\usermodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:models\\usermodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\company\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\company\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\company\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\company\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\admin\\addadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\admin\\addadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\admin\\companies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\admin\\companies.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\auth\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\auth\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\services\\dealexpiryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:services\\dealexpiryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\helpers\\sessionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:helpers\\sessionhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\models\\companymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:models\\companymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|c:\\users\\taha hammad\\documents\\oop final project\\tripplannersystem\\tripplannersystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D1779FD0-7A35-2B2B-20DF-C67ECD156884}|TripPlannerSystem.csproj|solutionrelative:tripplannersystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditDeal.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Company\\EditDeal.cshtml",
+              "RelativeDocumentMoniker": "Views\\Company\\EditDeal.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Company\\EditDeal.cshtml",
+              "RelativeToolTip": "Views\\Company\\EditDeal.cshtml",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAAGgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T09:21:38.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Book.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Traveler\\Book.cshtml",
+              "RelativeDocumentMoniker": "Views\\Traveler\\Book.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Traveler\\Book.cshtml",
+              "RelativeToolTip": "Views\\Traveler\\Book.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAG4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T09:24:16.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookConfirm.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Traveler\\BookConfirm.cshtml",
+              "RelativeDocumentMoniker": "Views\\Traveler\\BookConfirm.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Traveler\\BookConfirm.cshtml",
+              "RelativeToolTip": "Views\\Traveler\\BookConfirm.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAE4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T09:25:12.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookSuccess.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Traveler\\BookSuccess.cshtml",
+              "RelativeDocumentMoniker": "Views\\Traveler\\BookSuccess.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Traveler\\BookSuccess.cshtml",
+              "RelativeToolTip": "Views\\Traveler\\BookSuccess.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAC4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T09:25:51.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PastBookings.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Traveler\\PastBookings.cshtml",
+              "RelativeDocumentMoniker": "Views\\Traveler\\PastBookings.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Traveler\\PastBookings.cshtml",
+              "RelativeToolTip": "Views\\Traveler\\PastBookings.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T09:26:22.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CompanyController.cs",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Controllers\\CompanyController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CompanyController.cs",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Controllers\\CompanyController.cs",
+              "RelativeToolTip": "Controllers\\CompanyController.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAuwKsAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:39:26.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateDeal.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Company\\CreateDeal.cshtml",
+              "RelativeDocumentMoniker": "Views\\Company\\CreateDeal.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Company\\CreateDeal.cshtml",
+              "RelativeToolTip": "Views\\Company\\CreateDeal.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAiwG0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T01:27:15.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TravelerController.cs",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Controllers\\TravelerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TravelerController.cs",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Controllers\\TravelerController.cs",
+              "RelativeToolTip": "Controllers\\TravelerController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAAJ0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:47:27.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "Services\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "Services\\DatabaseService.cs",
+              "ViewState": "AgIAAFICAAAAAAAAAAAuwGICAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:27:31.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookingModels.cs",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Models\\BookingModels.cs",
+              "RelativeDocumentMoniker": "Models\\BookingModels.cs",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Models\\BookingModels.cs",
+              "RelativeToolTip": "Models\\BookingModels.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:26:01.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DealModels.cs",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Models\\DealModels.cs",
+              "RelativeDocumentMoniker": "Models\\DealModels.cs",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Models\\DealModels.cs",
+              "RelativeToolTip": "Models\\DealModels.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:25:08.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAAKkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T00:53:56.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:29:47.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Traveler\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Traveler\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Traveler\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Traveler\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T09:22:50.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BrowseDeals.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Traveler\\BrowseDeals.cshtml",
+              "RelativeDocumentMoniker": "Views\\Traveler\\BrowseDeals.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Traveler\\BrowseDeals.cshtml",
+              "RelativeToolTip": "Views\\Traveler\\BrowseDeals.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T09:23:41.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserModels.cs",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Models\\UserModels.cs",
+              "RelativeDocumentMoniker": "Models\\UserModels.cs",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Models\\UserModels.cs",
+              "RelativeToolTip": "Models\\UserModels.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAywCIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:21:17.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHgFAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-08T09:29:24.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-05-08T09:30:33.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EditProfile.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Company\\EditProfile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Company\\EditProfile.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Company\\EditProfile.cshtml",
+              "RelativeToolTip": "Views\\Company\\EditProfile.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwDgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T01:25:57.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Company\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Company\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Company\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Company\\Dashboard.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAUwEoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T01:21:23.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AddAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Admin\\AddAdmin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\AddAdmin.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Admin\\AddAdmin.cshtml",
+              "RelativeToolTip": "Views\\Admin\\AddAdmin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T01:20:05.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Companies.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Admin\\Companies.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Companies.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Admin\\Companies.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Companies.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwDQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T01:19:28.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Users.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Admin\\Users.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Users.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwDUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T01:18:31.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwC4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T00:58:03.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAUwC8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T00:56:43.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Auth\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\SignUp.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Auth\\SignUp.cshtml",
+              "RelativeToolTip": "Views\\Auth\\SignUp.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAUwEUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T00:55:53.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T00:51:36.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T00:49:19.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowGcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-08T00:48:08.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAUwFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:34:56.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:30:34.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DealExpiryService.cs",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Services\\DealExpiryService.cs",
+              "RelativeDocumentMoniker": "Services\\DealExpiryService.cs",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Services\\DealExpiryService.cs",
+              "RelativeToolTip": "Services\\DealExpiryService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA0wB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:29:03.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SessionHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Helpers\\SessionHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\SessionHelper.cs",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Helpers\\SessionHelper.cs",
+              "RelativeToolTip": "Helpers\\SessionHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:26:48.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CompanyModels.cs",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Models\\CompanyModels.cs",
+              "RelativeDocumentMoniker": "Models\\CompanyModels.cs",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Models\\CompanyModels.cs",
+              "RelativeToolTip": "Models\\CompanyModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:24:00.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-08T00:19:14.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwCQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T00:18:45.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TripPlannerSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\TripPlannerSystem.csproj",
+              "RelativeDocumentMoniker": "TripPlannerSystem.csproj",
+              "ToolTip": "C:\\Users\\Taha Hammad\\Documents\\oop final project\\TripPlannerSystem\\TripPlannerSystem.csproj",
+              "RelativeToolTip": "TripPlannerSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-08T00:14:21.968Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="dashboard-page">
+    <div class="dashboard-header">
+        <h1>Admin Dashboard</h1>
+        <p>Welcome back, <strong>@ViewBag.Username</strong>. Here is the system overview.</p>
+    </div>
+
+    @{
+        var s = ViewBag.Stats as Dictionary<string, int>;
+    }
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <span class="stat-icon">👤</span>
+            <div><h3>@s["TotalTravelers"]</h3><p>Travelers</p></div>
+        </div>
+        <div class="stat-card">
+            <span class="stat-icon">🏢</span>
+            <div><h3>@s["TotalCompanies"]</h3><p>Companies</p></div>
+        </div>
+        <div class="stat-card">
+            <span class="stat-icon">🎫</span>
+            <div><h3>@s["TotalDeals"]</h3><p>Total Deals</p></div>
+        </div>
+        <div class="stat-card">
+            <span class="stat-icon">✅</span>
+            <div><h3>@s["ActiveDeals"]</h3><p>Active Deals</p></div>
+        </div>
+        <div class="stat-card">
+            <span class="stat-icon">📋</span>
+            <div><h3>@s["TotalBookings"]</h3><p>Total Bookings</p></div>
+        </div>
+        <div class="stat-card">
+            <span class="stat-icon">🛡️</span>
+            <div><h3>@s["TotalAdmins"]</h3><p>Admins</p></div>
+        </div>
+    </div>
+
+    <div class="dash-actions">
+        <a href="/Admin/Users" class="dash-card-btn">👥 Manage Users</a>
+        <a href="/Admin/Companies" class="dash-card-btn">🏢 Manage Companies</a>
+        <a href="/Admin/AddAdmin" class="dash-card-btn">➕ Add Admin</a>
+    </div>
+</div>

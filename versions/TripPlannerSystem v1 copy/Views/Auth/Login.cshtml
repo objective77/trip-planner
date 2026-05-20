@@ -1,0 +1,48 @@
+﻿@model TripPlannerSystem.Models.LoginViewModel
+@{
+    ViewData["Title"] = "Login";
+}
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">✓ @TempData["Success"]</div>
+}
+
+<div class="auth-page">
+    <div class="auth-card">
+        <div class="auth-header">
+            <a href="/" class="auth-brand">✈ SafarNama</a>
+            <h2>Welcome Back</h2>
+            <p>Sign in to continue your journey</p>
+        </div>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert alert-error">✕ @ViewBag.Error</div>
+        }
+
+        <form method="post" action="/Auth/Login">
+            <div class="form-group">
+                <label>Account Type</label>
+                <select name="Role" class="form-control">
+                    <option value="Traveler">Traveler</option>
+                    <option value="Company">Travel Company</option>
+                    <option value="Admin">Admin</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="Email" class="form-control" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" name="Password" class="form-control" placeholder="Your password" required />
+            </div>
+            <button type="submit" class="btn-form-primary">Sign In</button>
+        </form>
+
+        <div class="auth-footer">
+            New to SafarNama? <a href="/Auth/SignUp">Create Account</a>
+        </div>
+    </div>
+</div>

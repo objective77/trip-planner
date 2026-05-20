@@ -1,0 +1,57 @@
+﻿@model TripPlannerSystem.Models.EditCompanyProfileViewModel
+@{
+    ViewData["Title"] = "Edit Profile";
+}
+
+<div class="auth-page">
+    <div class="auth-card auth-card-wide">
+        <div class="auth-header">
+            <h2>Edit Company Profile</h2>
+            <p>Update your details and how travelers see your brand</p>
+        </div>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert alert-error">✕ @ViewBag.Error</div>
+        }
+
+        <form method="post" action="/Company/EditProfile" enctype="multipart/form-data">
+            <input type="hidden" name="ExistingLogoPath" value="@Model.ExistingLogoPath" />
+
+            @if (!string.IsNullOrEmpty(Model.ExistingLogoPath))
+            {
+                <div class="logo-preview">
+                    <img src="@Model.ExistingLogoPath" alt="Current Logo" />
+                    <p>Current Logo</p>
+                </div>
+            }
+
+            <div class="form-group">
+                <label>Company Logo</label>
+                <input type="file" name="LogoFile" class="form-control" accept="image/*" />
+                <small>Upload a new logo (JPG, PNG). Leave blank to keep existing.</small>
+            </div>
+            <div class="form-group">
+                <label>Company Name</label>
+                <input type="text" name="CompanyName" class="form-control"
+                       value="@Model.CompanyName" required />
+            </div>
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="Email" class="form-control"
+                       value="@Model.Email" required />
+            </div>
+            <div class="form-group">
+                <label>Company Description</label>
+                <textarea name="Description" class="form-control form-textarea"
+                          placeholder="Tell travelers why they should choose you — your motto, your experience, your destinations...">@Model.Description</textarea>
+            </div>
+
+            <button type="submit" class="btn-form-primary">Save Changes</button>
+        </form>
+
+        <div class="auth-footer">
+            <a href="/Company/Dashboard">← Back to Dashboard</a>
+        </div>
+    </div>
+</div>

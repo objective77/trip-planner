@@ -1,0 +1,144 @@
+﻿@model TripPlannerSystem.Models.CreateDealViewModel
+@{
+    ViewData["Title"] = "Publish New Deal";
+}
+
+<div class="auth-page">
+    <div class="auth-card auth-card-wide">
+        <div class="auth-header">
+            <h2>Publish New Deal</h2>
+            <p>Fill in the deal details. Tiers have default multipliers but you can change them.</p>
+        </div>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert alert-error">✕ @ViewBag.Error</div>
+        }
+
+        <form method="post" action="/Company/CreateDeal">
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Deal Name</label>
+                    <input type="text" name="DealName" class="form-control"
+                           value="@Model.DealName" placeholder="e.g. Hunza Valley Explorer" required />
+                </div>
+                <div class="form-group">
+                    <label>Destination (City)</label>
+                    <input type="text" name="Destination" class="form-control"
+                           value="@Model.Destination" placeholder="e.g. Hunza, Murree, Lahore" required />
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Deal Description</label>
+                <textarea name="Description" class="form-control form-textarea"
+                          placeholder="Describe what is included — transport, hotel, activities...">@Model.Description</textarea>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Base Price (PKR) — per person, Economy</label>
+                    <input type="number" name="BasePrice" class="form-control"
+                           value="@Model.BasePrice" min="1" required />
+                </div>
+                <div class="form-group">
+                    <label>Max Capacity (seats)</label>
+                    <input type="number" name="MaxCapacity" class="form-control"
+                           value="@Model.MaxCapacity" min="1" required />
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Trip Duration (Days)</label>
+                    <input type="number" name="TripDurationDays" class="form-control"
+                           value="@Model.TripDurationDays" min="1" required />
+                    <small>Nights = Days - 1</small>
+                </div>
+            </div>
+
+            <div class="form-section-title">Tier Multipliers & Benefits</div>
+            <p style="font-size:0.85rem;color:var(--muted);margin-bottom:16px">
+                Set the price multiplier and describe what each tier includes so travelers can compare.
+            </p>
+
+            <div class="tier-edit-grid">
+                <div class="tier-edit-card economy">
+                    <div class="tier-edit-header">Economy</div>
+                    <div class="form-group">
+                        <label>Price Multiplier (×)</label>
+                        <input type="number" name="EconomyMultiplier" class="form-control"
+                               value="@Model.EconomyMultiplier" step="0.01" min="0.1" required />
+                    </div>
+                    <div class="form-group">
+                        <label>What is included?</label>
+                        <textarea name="EconomyBenefits" class="form-control form-textarea"
+                                  placeholder="e.g. Shared transport, 3-star hotel, No meals">@Model.EconomyBenefits</textarea>
+                    </div>
+                </div>
+
+                <div class="tier-edit-card deluxe">
+                    <div class="tier-edit-header">Deluxe</div>
+                    <div class="form-group">
+                        <label>Price Multiplier (×)</label>
+                        <input type="number" name="DeluxeMultiplier" class="form-control"
+                               value="@Model.DeluxeMultiplier" step="0.01" min="0.1" required />
+                    </div>
+                    <div class="form-group">
+                        <label>What is included?</label>
+                        <textarea name="DeluxeBenefits" class="form-control form-textarea"
+                                  placeholder="e.g. Private transport, 4-star hotel, Breakfast included">@Model.DeluxeBenefits</textarea>
+                    </div>
+                </div>
+
+                <div class="tier-edit-card luxury">
+                    <div class="tier-edit-header">Luxury</div>
+                    <div class="form-group">
+                        <label>Price Multiplier (×)</label>
+                        <input type="number" name="LuxuryMultiplier" class="form-control"
+                               value="@Model.LuxuryMultiplier" step="0.01" min="0.1" required />
+                    </div>
+                    <div class="form-group">
+                        <label>What is included?</label>
+                        <textarea name="LuxuryBenefits" class="form-control form-textarea"
+                                  placeholder="e.g. Private transport, 5-star hotel, All meals included">@Model.LuxuryBenefits</textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group" style="margin-top:20px">
+                <label class="checkbox-label">
+                    <input type="checkbox" name="IsLimitedTime" value="true"
+                           onchange="toggleDates()" id="limitedCheck" />
+                    This is a limited-time deal (has an expiry date)
+                </label>
+            </div>
+
+            <div id="dateFields" style="display:none" class="form-row">
+                <div class="form-group">
+                    <label>Start Date</label>
+                    <input type="date" name="StartDate" class="form-control"
+                           min="@DateTime.Today.ToString("yyyy-MM-dd")" />
+                </div>
+                <div class="form-group">
+                    <label>End Date</label>
+                    <input type="date" name="EndDate" class="form-control"
+                           min="@DateTime.Today.ToString("yyyy-MM-dd")" />
+                </div>
+            </div>
+
+            <button type="submit" class="btn-form-primary">Publish Deal</button>
+        </form>
+
+        <div class="auth-footer">
+            <a href="/Company/Dashboard">← Back to Dashboard</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    function toggleDates() {
+        document.getElementById("dateFields").style.display =
+            document.getElementById("limitedCheck").checked ? "flex" : "none";
+    }
+</script>

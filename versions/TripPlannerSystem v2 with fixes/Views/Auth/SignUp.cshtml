@@ -1,0 +1,70 @@
+﻿@model TripPlannerSystem.Models.SignUpViewModel
+@{
+    ViewData["Title"] = "Sign Up";
+}
+
+<div class="auth-page">
+    <div class="auth-card">
+        <div class="auth-header">
+            <a href="/" class="auth-brand">✈ SafarNama</a>
+            <h2>Create Your Account</h2>
+            <p>Join Pakistan's premier travel platform</p>
+        </div>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert alert-error">✕ @ViewBag.Error</div>
+        }
+
+        <form method="post" action="/Auth/SignUp">
+            <div class="form-group">
+                <label>I am a</label>
+                <select name="Role" id="roleSelect" class="form-control" onchange="toggleRoleFields()">
+                    <option value="Traveler">Traveler</option>
+                    <option value="Company">Travel Company</option>
+                </select>
+            </div>
+
+            <div id="travelerFields">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" name="Username" class="form-control" placeholder="e.g. ali_explorer" />
+                </div>
+            </div>
+
+            <div id="companyFields" style="display:none">
+                <div class="form-group">
+                    <label>Company Name</label>
+                    <input type="text" name="CompanyName" class="form-control" placeholder="e.g. Roam Pakistan Tours" />
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" name="Email" class="form-control" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" name="Password" class="form-control" placeholder="Min 6 characters" required />
+            </div>
+            <div class="form-group">
+                <label>Confirm Password</label>
+                <input type="password" name="ConfirmPassword" class="form-control" placeholder="Repeat password" required />
+            </div>
+
+            <button type="submit" class="btn-form-primary">Create Account</button>
+        </form>
+
+        <div class="auth-footer">
+            Already have an account? <a href="/Auth/Login">Sign In</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    function toggleRoleFields() {
+        var r = document.getElementById('roleSelect').value;
+        document.getElementById('travelerFields').style.display = r === 'Traveler' ? 'block' : 'none';
+        document.getElementById('companyFields').style.display  = r === 'Company'  ? 'block' : 'none';
+    }
+</script>

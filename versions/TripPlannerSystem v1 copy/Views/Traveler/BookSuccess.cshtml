@@ -1,0 +1,46 @@
+﻿@model TripPlannerSystem.Models.BookingConfirmationViewModel
+@{
+    ViewData["Title"] = "Booking Confirmed";
+}
+
+<div class="auth-page">
+    <div class="auth-card">
+        <div class="success-banner">
+            <span class="success-icon">🎉</span>
+            <h2>Booking Confirmed!</h2>
+            <p>Your trip to <strong>@Model.Destination</strong> is booked.</p>
+        </div>
+
+        <div class="bill-breakdown">
+            <h3>@Model.DealName</h3>
+            <div class="bill-row">
+                <span>Tier</span>
+                <strong>@Model.TierName</strong>
+            </div>
+            <div class="bill-row">
+                <span>People</span>
+                <strong>@Model.NumberOfPeople</strong>
+            </div>
+            <div class="bill-row">
+                <span>Travelling As</span>
+                <strong>@Model.RelationshipType</strong>
+            </div>
+            @if (!string.IsNullOrEmpty(Model.DietaryPreferences))
+            {
+                <div class="bill-row">
+                    <span>Dietary</span>
+                    <strong>@Model.DietaryPreferences</strong>
+                </div>
+            }
+            <div class="bill-total">
+                <span>Total Paid</span>
+                <strong>PKR @Model.FinalPrice.ToString("N0")</strong>
+            </div>
+        </div>
+
+        <a href="/Traveler/Dashboard" class="btn-form-primary"
+               style="display:block;text-align:center;text-decoration:none">
+            ← Back to Dashboard
+        </a>
+    </div>
+</div>

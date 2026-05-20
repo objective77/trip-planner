@@ -1,0 +1,54 @@
+﻿@model List<TripPlannerSystem.Models.AppUser>
+@{
+    ViewData["Title"] = "Manage Users";
+}
+
+<div class="dashboard-page">
+    <div class="dashboard-header">
+        <h1>User Accounts</h1>
+        <p>All registered travelers and admins on the platform.</p>
+    </div>
+
+    <div class="table-card">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Username</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Joined</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var u in Model)
+                {
+                    <tr>
+                        <td>@u.UserID</td>
+                        <td>@u.Username</td>
+                        <td>@u.Email</td>
+                        <td><span class="badge badge-@u.Role.ToLower()">@u.Role</span></td>
+                        <td>@u.CreatedAt.ToString("dd MMM yyyy")</td>
+                        <td>
+                            @if (!u.IsSystemDefined)
+                            {
+                                <form method="post" action="/Admin/DeleteUser" style="display:inline">
+                                    <input type="hidden" name="userID" value="@u.UserID" />
+                                    <button type="submit" class="btn-danger-sm"
+                                            onclick="return confirm('Delete this user?')">
+                                        Delete
+                                    </button>
+                                </form>
+                            }
+                            else
+                            {
+                                <span class="badge-protected">Root Admin</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

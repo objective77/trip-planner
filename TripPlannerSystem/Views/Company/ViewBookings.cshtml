@@ -1,0 +1,78 @@
+﻿@model List<TripPlannerSystem.Models.CompanyBookingViewModel>
+@{
+    ViewData["Title"] = "View Bookings";
+}
+
+<div class="dashboard-page">
+    <div class="dashboard-header">
+        <h1>Traveler Bookings</h1>
+        <p>All bookings made for your deals. Traveler contact details are shown for trip coordination.</p>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="empty-state">
+            <span>📋</span>
+            <p>No bookings have been made for your deals yet.</p>
+            <a href="/Company/Dashboard" class="btn-primary">Back to Dashboard</a>
+        </div>
+    }
+    else
+    {
+        <div class="table-card">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Deal</th>
+                        <th>Tier</th>
+                        <th>Traveler</th>
+                        <th>Phone</th>
+                        <th>Dietary</th>
+                        <th>City</th>
+                        <th>People</th>
+                        <th>Trip Dates</th>
+                        <th>Total</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var b in Model)
+                    {
+                        <tr>
+                            <td>
+                                <strong>@b.DealName</strong>
+                                <br />
+                                <small style="color:var(--muted)">📍 @b.Destination</small>
+                            </td>
+                            <td><span class="badge badge-tier">@b.TierName</span></td>
+                            <td>
+                                <strong>@b.Username</strong>
+                                <br />
+                                <small style="color:var(--muted)">@b.Email</small>
+                            </td>
+                            <td>@(b.PhoneNumber ?? "—")</td>
+                            <td>@(b.DietaryPreferences ?? "—")</td>
+                            <td>@(b.CityOfResidence ?? "—")</td>
+                            <td style="text-align:center">@b.NumberOfPeople</td>
+                            <td>
+                                @b.BookingStartDate.ToString("dd MMM")
+                                →
+                                @b.BookingEndDate.ToString("dd MMM yyyy")
+                            </td>
+                            <td><strong>PKR @b.FinalPrice.ToString("N0")</strong></td>
+                            <td>
+                                <span class="deal-status @(b.Status == "Confirmed" ? "status-active" : "status-inactive")">
+                                    @b.Status
+                                </span>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+
+    <div style="margin-top:20px">
+        <a href="/Company/Dashboard" class="btn-outline-sm">← Back to Dashboard</a>
+    </div>
+</div>

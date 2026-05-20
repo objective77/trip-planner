@@ -1,0 +1,75 @@
+﻿@{
+    ViewData["Title"] = "Company Dashboard";
+}
+@{
+    var company = ViewBag.Company as TripPlannerSystem.Models.Company;
+}
+@{
+    var deals = ViewBag.Deals as List<TripPlannerSystem.Models.Deal>;
+}
+
+<div class="dashboard-page">
+    <div class="dashboard-header">
+        <div class="company-header">
+            <div class="company-hero-info">
+                @if (!string.IsNullOrEmpty(company?.LogoPath))
+                {
+                    <img src="@company.LogoPath" alt="Logo" class="company-logo" />
+                }
+                <h1>@company?.CompanyName</h1>
+                <p>@(company?.Description ?? "No description yet. Edit your profile to add one.")</p>
+                <a href="/Company/EditProfile" class="btn-outline-sm">✏️ Edit Profile</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-bar">
+        <h2>Your Deals</h2>
+        <a href="/Company/CreateDeal" class="btn-primary-sm">+ Publish New Deal</a>
+    </div>
+
+    @if (deals == null || deals.Count == 0)
+    {
+        <div class="empty-state">
+            <span>🎫</span>
+            <p>You have not published any deals yet.</p>
+            <a href="/Company/CreateDeal" class="btn-primary">Publish Your First Deal</a>
+        </div>
+    }
+    else
+    {
+        <div class="deals-grid">
+            @foreach (var d in deals)
+            {
+                <div class="deal-card @(d.IsActive ? "" : "deal-inactive")">
+                    <div class="deal-card-header">
+                        <h3>@d.DealName</h3>
+                        <span class="deal-status @(d.IsActive ? "status-active" : "status-inactive")">
+                            @(d.IsActive ? "Active" : "Inactive")
+                        </span>
+                    </div>
+                    <p class="deal-destination">📍 @d.Destination</p>
+                    <p class="deal-price">
+                        PKR @d.BasePrice.ToString("N0")
+                        <span>/ person (Economy)</span>
+                    </p>
+                    <p class="deal-seats">🪑 @d.SeatsRemaining of @d.MaxCapacity seats left</p>
+                    @if (d.IsLimitedTime)
+                    {
+                        <p class="deal-expiry">⏰ Expires: @d.EndDate?.ToString("dd MMM yyyy")</p>
+                    }
+                    <div class="deal-actions">
+                        <a href="/Company/EditDeal/@d.DealID" class="btn-outline-sm">Edit</a>
+                        <form method="post" action="/Company/DeleteDeal" style="display:inline">
+                            <input type="hidden" name="id" value="@d.DealID" />
+                            <button type="submit" class="btn-danger-sm"
+                                    onclick="return confirm('Remove this deal?')">
+                                Remove
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

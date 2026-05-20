@@ -1,0 +1,99 @@
+﻿@model TripPlannerSystem.Models.EditCompanyProfileViewModel
+@{
+    ViewData["Title"] = "Edit Profile";
+}
+
+<div class="auth-page">
+    <div class="auth-card auth-card-wide">
+        <div class="auth-header">
+            <h2>Edit Company Profile</h2>
+            <p>Update your business details and how travelers see your brand</p>
+        </div>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert alert-error">✕ @ViewBag.Error</div>
+        }
+
+        <form method="post" action="/Company/EditProfile" enctype="multipart/form-data">
+            <input type="hidden" name="ExistingLogoPath" value="@Model.ExistingLogoPath" />
+
+            @if (!string.IsNullOrEmpty(Model.ExistingLogoPath))
+            {
+                <div class="logo-preview">
+                    <img src="@Model.ExistingLogoPath" alt="Current Logo" />
+                    <p>Current Logo</p>
+                </div>
+            }
+
+            <div class="form-group">
+                <label>Company Logo</label>
+                <input type="file" name="LogoFile" class="form-control" accept="image/*" />
+                <small>Upload a new logo (JPG, PNG). Leave blank to keep existing.</small>
+            </div>
+
+            <div class="form-section-title">Business Information</div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Business / Agency Name</label>
+                    <input type="text" name="CompanyName" class="form-control"
+                           value="@Model.CompanyName" required />
+                </div>
+                <div class="form-group">
+                    <label>Business Email Address</label>
+                    <input type="email" name="Email" class="form-control"
+                           value="@Model.Email" required />
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Business Phone Number</label>
+                    <div class="phone-input-group">
+                        <span class="phone-prefix">+92</span>
+                        <input type="text" id="editCompanyPhone"
+                               class="form-control phone-input"
+                               placeholder="3001234567" maxlength="10"
+                               value="@(Model.PhoneNumber?.StartsWith("+92") == true ? Model.PhoneNumber.Substring(3) : Model.PhoneNumber)"
+                               oninput="this.value=this.value.replace(/[^0-9]/g,'')" />
+                    </div>
+                    <small>Enter 10 digits after +92</small>
+                </div>
+                <div class="form-group">
+                    <label>Business Registration / License No.</label>
+                    <input type="text" name="RegistrationNumber" class="form-control"
+                           value="@Model.RegistrationNumber"
+                           placeholder="e.g. REG-12345" />
+                </div>
+            </div>
+            <div class="form-group">
+                <label>Official Address / Headquarters</label>
+                <input type="text" name="Address" class="form-control"
+                       value="@Model.Address"
+                       placeholder="e.g. 123 Mall Road, Lahore" />
+            </div>
+            <div class="form-group">
+                <label>Company Description</label>
+                <textarea name="Description" class="form-control form-textarea"
+                          placeholder="Tell travelers why they should choose you...">@Model.Description</textarea>
+            </div>
+
+            <input type="hidden" name="PhoneNumber" id="phoneHidden"
+                   value="@Model.PhoneNumber" />
+
+            <button type="submit" class="btn-form-primary">Save Changes</button>
+        </form>
+
+        <div class="auth-footer">
+            <a href="/Company/Dashboard">← Back to Dashboard</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.querySelector('form').addEventListener('submit', function() {
+        var input = document.getElementById('editCompanyPhone');
+        var hidden = document.getElementById('phoneHidden');
+        if (input && input.value)
+            hidden.value = '+92' + input.value;
+    });
+</script>

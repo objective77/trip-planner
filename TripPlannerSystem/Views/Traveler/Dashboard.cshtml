@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "Traveler Dashboard";
+}
+
+<div class="dashboard-page">
+    <div class="dashboard-header">
+        <h1>Welcome, @ViewBag.Username! 👋</h1>
+        <p>Where would you like to go today?</p>
+    </div>
+
+    <div class="traveler-cards">
+        <a href="/Traveler/BrowseDeals" class="traveler-dash-card">
+            <span class="tdc-icon">🔍</span>
+            <h3>Browse Deals</h3>
+            <p>Search and filter travel packages across Pakistan by destination or budget</p>
+            <span class="tdc-arrow">→</span>
+        </a>
+        <a href="/Traveler/PastBookings" class="traveler-dash-card">
+            <span class="tdc-icon">📋</span>
+            <h3>My Bookings</h3>
+            <p>View a history of all the trips you have booked through SafarNama</p>
+            <span class="tdc-arrow">→</span>
+        </a>
+    </div>
+</div>

@@ -1,0 +1,104 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] — SafarNama</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+
+    <nav class="navbar">
+        <a class="navbar-brand" href="/">✈ SafarNama</a>
+        <div class="navbar-links">
+            @{
+                var role = Context.Session.GetString("UserRole");
+                var username = Context.Session.GetString("Username");
+                var companyName = Context.Session.GetString("CompanyName");
+            }
+
+            @if (role == "Admin")
+            {
+                <a href="/Admin/Dashboard">Dashboard</a>
+                <a href="/Admin/Users">Users</a>
+                <a href="/Admin/Companies">Companies</a>
+                <a href="/Admin/AddAdmin">Add Admin</a>
+                <span class="nav-user">👤 @username</span>
+                <a href="/Auth/Logout" class="btn-nav-logout">Logout</a>
+            }
+            else if (role == "Company")
+            {
+                <a href="/Company/Dashboard">Dashboard</a>
+                <a href="/Company/CreateDeal">New Deal</a>
+                <a href="/Company/EditProfile">Edit Profile</a>
+                <span class="nav-user">🏢 @companyName</span>
+                <a href="/Auth/Logout" class="btn-nav-logout">Logout</a>
+            }
+            else if (role == "Traveler")
+            {
+                <a href="/Traveler/Dashboard">Dashboard</a>
+                <a href="/Traveler/BrowseDeals">Browse Deals</a>
+                <a href="/Traveler/PastBookings">My Bookings</a>
+                <span class="nav-user">👤 @username</span>
+                <a href="/Auth/Logout" class="btn-nav-logout">Logout</a>
+            }
+            else
+            {
+                <a href="/Auth/Login">Login</a>
+                <a href="/Auth/SignUp" class="btn-nav-signup">Sign Up</a>
+            }
+        </div>
+    </nav>
+
+    <main>
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success">✓ @TempData["Success"]</div>
+        }
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-error">✕ @TempData["Error"]</div>
+        }
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>✈ SafarNama</h3>
+                <p>Pakistan's premier trip planning platform. Discover breathtaking destinations across the country — from misty northern valleys to golden southern shores.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/Auth/Login">Login</a></li>
+                    <li><a href="/Auth/SignUp">Sign Up</a></li>
+                    <li><a href="/Traveler/BrowseDeals">Browse Deals</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>For Companies</h4>
+                <ul>
+                    <li><a href="/Auth/SignUp">Register Your Business</a></li>
+                    <li><a href="/Company/Dashboard">Vendor Portal</a></li>
+                    <li><a href="/Company/CreateDeal">Publish a Deal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>📧 support@safarnama.pk</p>
+                <p>📞 +92-300-0000000</p>
+                <p>📍 Lahore, Punjab, Pakistan</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© @DateTime.Now.Year SafarNama. All rights reserved. | Built for Pakistan 🇵🇰</p>
+        </div>
+    </footer>
+
+    <script src="~/js/site.js"></script>
+</body>
+</html>

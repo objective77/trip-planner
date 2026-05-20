@@ -1,0 +1,59 @@
+﻿@model List<TripPlannerSystem.Models.PastDeal>
+@{
+    ViewData["Title"] = "My Bookings";
+}
+
+<div class="dashboard-page">
+    <div class="dashboard-header">
+        <h1>My Past Bookings</h1>
+        <p>A history of all the trips you have booked through SafarNama</p>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="empty-state">
+            <span>✈️</span>
+            <p>You have not booked any trips yet.</p>
+            <a href="/Traveler/BrowseDeals" class="btn-primary">Browse Deals</a>
+        </div>
+    }
+    else
+    {
+        <div class="table-card">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Deal</th>
+                        <th>Destination</th>
+                        <th>Tier</th>
+                        <th>Trip Dates</th>
+                        <th>Amount Paid</th>
+                        <th>Booked On</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @{
+                        int i = 1;
+                    }
+                    @foreach (var p in Model)
+                    {
+                        <tr>
+                            <td>@(i++)</td>
+                            <td><strong>@p.SnapshotDealName</strong></td>
+                            <td>📍 @p.SnapshotDestination</td>
+                            <td><span class="badge badge-tier">@p.SnapshotTierName</span></td>
+                            <td>@p.BookingStartDate.ToString("dd MMM") → @p.BookingEndDate.ToString("dd MMM yyyy")</td>
+                            <td><strong>PKR @p.FinalPrice.ToString("N0")</strong></td>
+                            <td>@p.SnapshotDate.ToString("dd MMM yyyy")</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+
+    <div style="margin-top:20px">
+        <a href="/Traveler/Dashboard" class="btn-outline-sm">← Back to Dashboard</a>
+    </div>
+</div>

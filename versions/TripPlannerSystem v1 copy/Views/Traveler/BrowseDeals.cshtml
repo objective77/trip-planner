@@ -1,0 +1,76 @@
+﻿@model List<TripPlannerSystem.Models.Deal>
+@{
+    ViewData["Title"] = "Browse Deals";
+}
+
+<div class="dashboard-page">
+    <div class="dashboard-header">
+        <h1>Browse Travel Deals</h1>
+        <p>Find your perfect trip across Pakistan</p>
+    </div>
+
+    <div class="search-bar-section">
+        <form method="get" action="/Traveler/BrowseDeals" class="search-form">
+            <div class="search-field">
+                <label>Destination</label>
+                <input type="text" name="destination" class="form-control"
+                       placeholder="e.g. Hunza, Murree, Lahore..."
+                       value="@ViewBag.Destination" />
+            </div>
+            <div class="search-field">
+                <label>Max Budget: <strong>PKR <span id="budgetLabel">@(ViewBag.MaxBudget ?? ViewBag.MaxPrice)</span></strong></label>
+                <input type="range" name="maxBudget" id="budgetSlider"
+                       min="0" max="@ViewBag.MaxPrice"
+                       value="@(ViewBag.MaxBudget ?? ViewBag.MaxPrice)"
+                       oninput="document.getElementById('budgetLabel').textContent = parseInt(this.value).toLocaleString()" />
+            </div>
+            <button type="submit" class="btn-primary-sm">Search</button>
+            <a href="/Traveler/BrowseDeals" class="btn-outline-sm">Clear</a>
+        </form>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="empty-state">
+            <span>🔍</span>
+            <p>No deals found matching your search. Try adjusting your filters.</p>
+        </div>
+    }
+    else
+    {
+        <div class="deals-grid">
+            @foreach (var d in Model)
+            {
+                <div class="deal-card">
+                    <div class="deal-card-header">
+                        <h3>@d.DealName</h3>
+                        @if (d.IsLimitedTime)
+                        {
+                            <span class="deal-flash">⚡ Limited Time</span>
+                        }
+                    </div>
+                    <p class="deal-company">🏢 @d.CompanyName</p>
+                    <p class="deal-destination">📍 @d.Destination</p>
+                    <p class="deal-desc">
+                        @(d.Description?.Length > 100
+                            ? d.Description.Substring(0, 100) + "..."
+                            : d.Description)
+                    </p>
+                    <div class="deal-price-row">
+                        <span class="deal-price">PKR @d.BasePrice.ToString("N0")</span>
+                        <span class="deal-price-sub">per person (Economy)</span>
+                    </div>
+                    <p class="deal-seats">🪑 @d.SeatsRemaining seats remaining</p>
+                    @if (d.IsLimitedTime)
+                    {
+                        <p class="deal-expiry">⏰ Expires @d.EndDate?.ToString("dd MMM yyyy")</p>
+                    }
+                    <a href="/Traveler/Book/@d.DealID" class="btn-form-primary"
+                           style="display:block;text-align:center;margin-top:12px;text-decoration:none">
+                        Book This Deal
+                    </a>
+                </div>
+            }
+        </div>
+    }
+</div>

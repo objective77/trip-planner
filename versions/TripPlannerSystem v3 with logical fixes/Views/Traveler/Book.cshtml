@@ -1,0 +1,111 @@
+﻿@model TripPlannerSystem.Models.BookingFormViewModel
+@{
+    ViewData["Title"] = "Book Deal";
+}
+
+<div class="auth-page">
+    <div class="auth-card auth-card-wide">
+        <div class="auth-header">
+            <h2>@Model.DealName</h2>
+            <p>📍 @Model.Destination &nbsp;|&nbsp; 🏢 @Model.CompanyName</p>
+            <p class="deal-base-label">
+                Base Price: <strong>PKR @Model.BasePrice.ToString("N0")</strong> per person (Economy)
+                &nbsp;|&nbsp;
+                🗓️ <strong>@Model.TripDurationDays Days / @Model.TripDurationNights Nights</strong>
+            </p>
+        </div>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert alert-error">✕ @ViewBag.Error</div>
+        }
+
+        <form method="post" action="/Traveler/BookPreview">
+            <input type="hidden" name="DealID" value="@Model.DealID" />
+            <input type="hidden" name="DealName" value="@Model.DealName" />
+            <input type="hidden" name="Destination" value="@Model.Destination" />
+            <input type="hidden" name="CompanyName" value="@Model.CompanyName" />
+            <input type="hidden" name="BasePrice" value="@Model.BasePrice" />
+            <input type="hidden" name="TripDurationDays" value="@Model.TripDurationDays" />
+
+            <div class="form-group">
+                <label>Select Tier</label>
+                <div class="tier-cards">
+                    @foreach (var t in Model.Tiers)
+                    {
+                        <label class="tier-option">
+                            <input type="radio" name="SelectedTierID" value="@t.TierID" required />
+                            <div class="tier-card-inner">
+                                <strong>@t.TierName</strong>
+                                <span>×@t.PriceMultiplier.ToString("F2")</span>
+                                <small>PKR @((Model.BasePrice * t.PriceMultiplier).ToString("N0")) /person</small>
+                            </div>
+                        </label>
+                    }
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Number of People</label>
+                    <input type="number" name="NumberOfPeople" class="form-control"
+                           value="1" min="1" max="50" required />
+                </div>
+                <div class="form-group">
+                    <label>Travelling As</label>
+                    <select name="RelationshipType" class="form-control">
+                        <option value="Solo">Solo</option>
+                        <option value="Family">Family</option>
+                        <option value="Friends">Friends</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Trip Start Date</label>
+                <input type="date" name="BookingStartDate" class="form-control"
+                       value="@Model.BookingStartDate.ToString("yyyy-MM-dd")"
+                       min="@DateTime.Today.ToString("yyyy-MM-dd")"
+                       onchange="updateEndDate(this.value)" required />
+                <small>Your trip will run for @Model.TripDurationDays days / @Model.TripDurationNights nights from this date.</small>
+            </div>
+
+            <div class="form-group">
+                <label>Trip End Date (Auto-calculated)</label>
+                <input type="text" id="endDateDisplay" class="form-control"
+                       value="" readonly
+                       style="background:#f0f0f0; cursor:not-allowed;" />
+            </div>
+
+            <div class="form-group">
+                <label>Dietary Requirements</label>
+                <input type="text" name="DietaryPreferences" class="form-control"
+                       value="@Model.DietaryPreferences"
+                       placeholder="e.g. Vegetarian, No nuts..." />
+                <small>Pre-filled from your profile. Edit if needed for this trip.</small>
+            </div>
+
+            <button type="submit" class="btn-form-primary">Preview My Bill →</button>
+        </form>
+
+        <div class="auth-footer">
+            <a href="/Traveler/BrowseDeals">← Back to Deals</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    var durationDays = @Model.TripDurationDays;
+
+    function updateEndDate(startDateStr) {
+        if (!startDateStr) return;
+        var start = new Date(startDateStr);
+        var end   = new Date(start);
+        end.setDate(end.getDate() + durationDays);
+        var options = { day: '2-digit', month: 'short', year: 'numeric' };
+        document.getElementById('endDateDisplay').value = end.toLocaleDateString('en-GB', options);
+    }
+
+    // Run on page load
+    updateEndDate('@Model.BookingStartDate.ToString("yyyy-MM-dd")');
+</script>

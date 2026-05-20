@@ -1,0 +1,64 @@
+﻿@model TripPlannerSystem.Models.BookingConfirmationViewModel
+@{
+    ViewData["Title"] = "Confirm Booking";
+}
+
+<div class="auth-page">
+    <div class="auth-card">
+        <div class="auth-header">
+            <h2>Review Your Booking</h2>
+            <p>Please confirm the details before finalising</p>
+        </div>
+
+        <div class="bill-breakdown">
+            <h3>@Model.DealName</h3>
+            <p>📍 @Model.Destination &nbsp; 🏢 @Model.CompanyName</p>
+            <div class="bill-row">
+                <span>Tier</span>
+                <strong>@Model.TierName (×@Model.TierMultiplier.ToString("F2"))</strong>
+            </div>
+            <div class="bill-row">
+                <span>Per Person Cost</span>
+                <strong>PKR @Model.PerPersonCost.ToString("N0")</strong>
+            </div>
+            <div class="bill-row">
+                <span>Number of People</span>
+                <strong>@Model.NumberOfPeople</strong>
+            </div>
+            <div class="bill-row">
+                <span>Travelling As</span>
+                <strong>@Model.RelationshipType</strong>
+            </div>
+            @if (!string.IsNullOrEmpty(Model.DietaryPreferences))
+            {
+                <div class="bill-row">
+                    <span>Dietary</span>
+                    <strong>@Model.DietaryPreferences</strong>
+                </div>
+            }
+            <div class="bill-total">
+                <span>Total Amount</span>
+                <strong>PKR @Model.FinalPrice.ToString("N0")</strong>
+            </div>
+        </div>
+
+        <form method="post" action="/Traveler/ConfirmBooking">
+            <input type="hidden" name="DealID" value="@Model.DealID" />
+            <input type="hidden" name="TierID" value="@Model.TierID" />
+            <input type="hidden" name="DealName" value="@Model.DealName" />
+            <input type="hidden" name="Destination" value="@Model.Destination" />
+            <input type="hidden" name="CompanyName" value="@Model.CompanyName" />
+            <input type="hidden" name="BasePrice" value="@Model.BasePrice" />
+            <input type="hidden" name="TierName" value="@Model.TierName" />
+            <input type="hidden" name="TierMultiplier" value="@Model.TierMultiplier" />
+            <input type="hidden" name="NumberOfPeople" value="@Model.NumberOfPeople" />
+            <input type="hidden" name="RelationshipType" value="@Model.RelationshipType" />
+            <input type="hidden" name="DietaryPreferences" value="@Model.DietaryPreferences" />
+            <button type="submit" class="btn-form-primary">Confirm & Book</button>
+        </form>
+
+        <div class="auth-footer">
+            <a href="/Traveler/BrowseDeals">← Cancel, go back</a>
+        </div>
+    </div>
+</div>
